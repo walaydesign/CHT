@@ -1,0 +1,112 @@
+body {
+    background-color: #fff;
+    font-family: "PingFang TC";
+}
+
+.container {
+    max-width: 768px;
+    @media screen and (max-width: 768px) {
+        padding: 0;
+    }
+}
+
+img {
+    max-width: 100%;
+}
+
+button {
+    border: 0;
+    outline: none;
+}
+
+.btn {
+    background-color: rgba(32, 156, 255, 1);
+    color: #fff;
+    border-radius: 100px;
+}
+
+.banner {
+    position: relative;
+    width: 100%;
+    padding-bottom: 96%;
+    >img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        top: 0;
+        left: 0;
+    }
+    button {
+        width: calc(100% - 40px);
+        padding: 14px;
+        position: absolute;
+        bottom: 8%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+.main {
+    padding: 60px 0;
+}
+
+.section {
+    margin-bottom: 32px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    padding: 0 20px;
+    img {
+        width: 24px;
+    }
+    h2 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: normal;
+    }
+}
+
+.swiper-common {
+    padding: 0 20px;
+}
+
+.swiper_item {
+    &_pic {
+        width: 100%;
+        padding-bottom: 100%;
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        margin-bottom: 12px;
+        &_main {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            top: 0;
+            left: 0;
+        }
+        .btn-play {
+            width: 28px;
+            position: absolute;
+            bottom: 6px;
+            right: 6px;
+        }
+        .bg-music {
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            visibility: hidden;
+        }
+    }
+    .btn {
+        width: 100%;
+        padding: 6px;
+    }
+}
